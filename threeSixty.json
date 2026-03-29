@@ -1,0 +1,62 @@
+{
+  "version": "3.113.36519.0",
+  "course_id": "6owQZYOqxWC",
+  "title": "Customer Service",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5neOIpF4oqY",
+      "title": "Title",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "67pSjab2WPE",
+      "title": "Overview",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "5XbVUkViQLg",
+      "title": "Scenario 1",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6pRiKi6sUEx",
+      "title": "3 P's of Excellence",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "62Yinao3beI",
+      "title": "Scenario 2",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "6P16d0Ty3Qt",
+      "title": "Quiz 1",
+      "scene_index": "1.6"
+    },
+    {
+      "id": "6mbUnbUloay",
+      "title": "Quiz 2",
+      "scene_index": "1.7"
+    },
+    {
+      "id": "6DlxnaeS5tD",
+      "title": "Completion",
+      "scene_index": "1.8"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1540,
+    "height": 838
+  },
+  "stage": {
+    "width": 1280,
+    "height": 720
+  }
+}
